@@ -1,0 +1,157 @@
+{
+  "metadata": {
+    "task_count": 12,
+    "pairs_analyzed": 11
+  },
+  "flagged_pairs": [
+    {
+      "task_a": "TASK-001: Deploy containerized API service to staging environment with health checks and r",
+      "task_b": "TASK-002: Deploy containerized API service to production environment with health checks an",
+      "task_a_id": "TASK-001",
+      "task_b_id": "TASK-002",
+      "duplicate_score": 0.7,
+      "shared_terms": [
+        "api",
+        "checks",
+        "containerized",
+        "deploy",
+        "environment",
+        "health",
+        "rollback",
+        "service"
+      ],
+      "overlap_reasons": [
+        "high_jaccard",
+        "shared_ngrams",
+        "shared_phrases"
+      ],
+      "recommended_action": "review"
+    },
+    {
+      "task_a": "TASK-002: Deploy containerized API service to production environment with health checks an",
+      "task_b": "TASK-003: Debug memory leak in background worker process causing server crashes under heav",
+      "task_a_id": "TASK-002",
+      "task_b_id": "TASK-003",
+      "duplicate_score": 0.03,
+      "shared_terms": [],
+      "overlap_reasons": [],
+      "recommended_action": "allow"
+    },
+    {
+      "task_a": "TASK-003: Debug memory leak in background worker process causing server crashes under heav",
+      "task_b": "TASK-004: Fix memory leak issue in background worker process leading to server crashes dur",
+      "task_a_id": "TASK-003",
+      "task_b_id": "TASK-004",
+      "duplicate_score": 0.45,
+      "shared_terms": [
+        "background",
+        "crashes",
+        "leak",
+        "memory",
+        "process",
+        "server",
+        "worker"
+      ],
+      "overlap_reasons": [
+        "high_jaccard",
+        "shared_ngrams",
+        "shared_phrases"
+      ],
+      "recommended_action": "review"
+    },
+    {
+      "task_a": "TASK-004: Fix memory leak issue in background worker process leading to server crashes dur",
+      "task_b": "TASK-005: Write unit tests for user registration flow with email verification and password",
+      "task_a_id": "TASK-004",
+      "task_b_id": "TASK-005",
+      "duplicate_score": 0.02,
+      "shared_terms": [],
+      "overlap_reasons": [],
+      "recommended_action": "allow"
+    },
+    {
+      "task_a": "TASK-005: Write unit tests for user registration flow with email verification and password",
+      "task_b": "TASK-006: Create unit tests for user signup flow with email verification and password vali",
+      "task_a_id": "TASK-005",
+      "task_b_id": "TASK-006",
+      "duplicate_score": 0.6,
+      "shared_terms": [
+        "email",
+        "flow",
+        "password",
+        "tests",
+        "unit",
+        "user",
+        "verification"
+      ],
+      "overlap_reasons": [
+        "high_jaccard",
+        "shared_ngrams",
+        "shared_phrases"
+      ],
+      "recommended_action": "review"
+    },
+    {
+      "task_a": "TASK-006: Create unit tests for user signup flow with email verification and password vali",
+      "task_b": "TASK-007: Set up Redis cache cluster for session management and rate limiting",
+      "task_a_id": "TASK-006",
+      "task_b_id": "TASK-007",
+      "duplicate_score": 0.02,
+      "shared_terms": [],
+      "overlap_reasons": [],
+      "recommended_action": "allow"
+    },
+    {
+      "task_a": "TASK-007: Set up Redis cache cluster for session management and rate limiting",
+      "task_b": "TASK-008: Configure nginx reverse proxy with SSL termination caching headers and load bala",
+      "task_a_id": "TASK-007",
+      "task_b_id": "TASK-008",
+      "duplicate_score": 0.04,
+      "shared_terms": [],
+      "overlap_reasons": [],
+      "recommended_action": "allow"
+    },
+    {
+      "task_a": "TASK-008: Configure nginx reverse proxy with SSL termination caching headers and load bala",
+      "task_b": "TASK-009: Migrate PostgreSQL database schema from v1 to v2 with zero-downtime migration",
+      "task_a_id": "TASK-008",
+      "task_b_id": "TASK-009",
+      "duplicate_score": 0.02,
+      "shared_terms": [],
+      "overlap_reasons": [],
+      "recommended_action": "allow"
+    },
+    {
+      "task_a": "TASK-009: Migrate PostgreSQL database schema from v1 to v2 with zero-downtime migration",
+      "task_b": "TASK-010: Update API documentation for new v2 endpoints using OpenAPI specification",
+      "task_a_id": "TASK-009",
+      "task_b_id": "TASK-010",
+      "duplicate_score": 0.05,
+      "shared_terms": [
+        "v2"
+      ],
+      "overlap_reasons": [],
+      "recommended_action": "allow"
+    },
+    {
+      "task_a": "TASK-010: Update API documentation for new v2 endpoints using OpenAPI specification",
+      "task_b": "TASK-011: Refactor legacy JavaScript frontend to TypeScript with strict mode enabled",
+      "task_a_id": "TASK-010",
+      "task_b_id": "TASK-011",
+      "duplicate_score": 0.01,
+      "shared_terms": [],
+      "overlap_reasons": [],
+      "recommended_action": "allow"
+    },
+    {
+      "task_a": "TASK-011: Refactor legacy JavaScript frontend to TypeScript with strict mode enabled",
+      "task_b": "TASK-012: Optimize React component rendering performance with memoization techniques",
+      "task_a_id": "TASK-011",
+      "task_b_id": "TASK-012",
+      "duplicate_score": 0.03,
+      "shared_terms": [],
+      "overlap_reasons": [],
+      "recommended_action": "allow"
+    }
+  ]
+}

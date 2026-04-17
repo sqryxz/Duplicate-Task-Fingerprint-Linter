@@ -1,0 +1,52 @@
+{
+  "tasks": [
+    {
+      "id": "TASK-001",
+      "description": "Deploy containerized API service to staging environment with health checks and rollback capability"
+    },
+    {
+      "id": "TASK-002",
+      "description": "Deploy containerized API service to production environment with health checks and rollback support"
+    },
+    {
+      "id": "TASK-003",
+      "description": "Debug memory leak in background worker process causing server crashes under heavy load"
+    },
+    {
+      "id": "TASK-004",
+      "description": "Fix memory leak issue in background worker process leading to server crashes during peak traffic"
+    },
+    {
+      "id": "TASK-005",
+      "description": "Write unit tests for user registration flow with email verification and password reset"
+    },
+    {
+      "id": "TASK-006",
+      "description": "Create unit tests for user signup flow with email verification and password validation"
+    },
+    {
+      "id": "TASK-007",
+      "description": "Set up Redis cache cluster for session management and rate limiting"
+    },
+    {
+      "id": "TASK-008",
+      "description": "Configure nginx reverse proxy with SSL termination caching headers and load balancing"
+    },
+    {
+      "id": "TASK-009",
+      "description": "Migrate PostgreSQL database schema from v1 to v2 with zero-downtime migration"
+    },
+    {
+      "id": "TASK-010",
+      "description": "Update API documentation for new v2 endpoints using OpenAPI specification"
+    },
+    {
+      "id": "TASK-011",
+      "description": "Refactor legacy JavaScript frontend to TypeScript with strict mode enabled"
+    },
+    {
+      "id": "TASK-012",
+      "description": "Optimize React component rendering performance with memoization techniques"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# No external dependencies required
+# Uses Python 3 standard library only:
+# - argparse
+# - json
+# - re
+# - collections
+# - pathlib
+# - sys
